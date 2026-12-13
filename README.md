@@ -16,5 +16,3 @@ Python, Streamlit, SQLite, Pandas, Plotly
     pip install -r requirements.txt
     streamlit run app.py
 
-## Screenshots
-Add your images here.
