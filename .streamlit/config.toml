@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+primaryColor = "#B83270"              # deep rose: buttons and highlights
+backgroundColor = "#FFF0F5"           # light pink page
+secondaryBackgroundColor = "#E3ECDD"  # pale sage: input boxes
+textColor = "#2F3B30"                 # dark green-grey, easy to read
+
+[theme.sidebar]
+backgroundColor = "#C9D8C0"           # sage green sidebar
+secondaryBackgroundColor = "#FFF0F5"
+
